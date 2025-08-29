@@ -10,4 +10,5 @@ void setup() {
 void draw() {
   background(255);
   circle(posX, posY, diametro);
+  circle(posX+60, posY, diametro);
 }
